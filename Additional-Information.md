@@ -9,27 +9,34 @@ Extra information must include at least two significant pieces of information.
 - PE32/PE32+ (WindowsNT)
 - ELF/FatELF (UNIX family)
 - Mach-O/Fat Mach-O (macOS)
+
 # Game files
 - PWAD/IWAD
 - GTA Text files
 - GTA RPF archives
+
 # Audio files
 - MIDI
 - NES Sound Format (NESM)
 - SNES Sound Format (SPC2)
+
 # Images
 - PNG
 - GIF
+
 # Documents
 - PalmDoc
 - Mobibook
+
 # Archive and compressed files
 - PKWare ZIP
 - KWAJ/SZDD (MS-DOS COMPACT/EXPAND)
 - ISO-9660 (CD images)
 - Tar
+
 # Packages
 - Debian
 - RPM
+
 # Firmwares
 - TRX v1/v2
