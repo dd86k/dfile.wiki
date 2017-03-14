@@ -37,6 +37,7 @@ Extra information must include at least two significant pieces of information.
 # Virtual disks
 - Oracle VirtualBox VDI
 - VMware Player/Workstation VMDK
+- VMware ESXi COW†
 - Microsoft VirtualPC/Hyper-V VHD
 - QEMU QCOW2 and QED
 
@@ -46,3 +47,5 @@ Extra information must include at least two significant pieces of information.
 
 # Firmwares
 - TRX v1/v2
+
+†Untested.
