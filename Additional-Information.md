@@ -34,6 +34,12 @@ Extra information must include at least two significant pieces of information.
 - ISO-9660 (CD images)
 - Tar
 
+# Virtual disks
+- Oracle VirtualBox VDI
+- VMware Player/Workstation VMDK
+- Microsoft VirtualPC/Hyper-V VHD
+- QEMU QCOW2 and QED
+
 # Packages
 - Debian
 - RPM
