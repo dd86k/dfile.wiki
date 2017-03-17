@@ -10,19 +10,15 @@ Extra information must include at least two significant pieces of information.
 - ELF/FatELF (UNIX family)
 - Mach-O/Fat Mach-O (macOS)
 
-# Game files
-- PWAD/IWAD
-- GTA Text files
-- GTA RPF archives
-
-# Audio files
-- MIDI
-- NES Sound Format (NESM)
-- SNES Sound Format (SPC2)
-
 # Images
 - PNG
 - GIF
+# Audio files
+- Ogg
+- FLAC
+- MIDI
+- NES Sound Format (NESM)
+- SNES Sound Format (SPC2)
 
 # Documents
 - PalmDoc
@@ -34,16 +30,21 @@ Extra information must include at least two significant pieces of information.
 - ISO-9660 (CD images)
 - Tar
 
+# Packages
+- Debian
+- RPM
+
+# Game files
+- PWAD/IWAD
+- GTA Text files
+- GTA RPF archives
+
 # Virtual disks
 - Oracle VirtualBox VDI
 - VMware Player/Workstation VMDK
 - VMware ESXi COW†
 - Microsoft VirtualPC/Hyper-V VHD
 - QEMU QCOW2 and QED
-
-# Packages
-- Debian
-- RPM
 
 # Firmwares
 - TRX v1/v2
