@@ -1,7 +1,5 @@
 dfile (~master) will provide extra information for the following files.
 
-Extra information must include at least two significant pieces of information.
-
 # Exectuables
 - MZ (MS-DOS)
 - NE (Windows 1.x-3.x)
@@ -13,6 +11,7 @@ Extra information must include at least two significant pieces of information.
 # Images
 - PNG
 - GIF
+
 # Audio files
 - Ogg
 - FLAC
