@@ -1,4 +1,4 @@
-dfile (~master) will provide extra information for the following files.
+dfile (~master) can provide extra information for the following files.
 
 # Exectuables
 - MZ (MS-DOS)
@@ -28,6 +28,8 @@ dfile (~master) will provide extra information for the following files.
 - KWAJ/SZDD (MS-DOS COMPACT/EXPAND)
 - ISO-9660 (CD images)
 - Tar
+- Microsoft Cabinet
+- InstallShield CAB
 
 # Packages
 - Debian
