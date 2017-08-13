@@ -1,0 +1,16 @@
+While Posix compliant systems have a nice `realpath` function, getting the soft symbolic link's target on Windows gets pretty coarse and is done via `DeviceIoControl`.
+
+| Platform | Architecture | Type | Works? |
+|---|---|---|---|
+| DMD | x86 | File | Yes |
+| | x86 | Directory | No |
+| | x86_mscoff | File | Yes |
+| | x86_mscoff | Directory | No |
+| | x86_64 | File | Yes |
+| | x86_64 | Directory | Yes |
+| LDC2 | x86 | File | No |
+| | x86 | Directory | No |
+| | x86_64 | File | No |
+| | x86_64 | Directory | No |
+
+Tested with DMD v2.075.0 and LDC2 v1.3.0 on Windows 10.
