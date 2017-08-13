@@ -2,7 +2,7 @@ While Posix compliant systems have a nice `realpath` function, getting the soft 
 
 Symlink target support for Windows can be added via the `Symlink` version at compile time.
 
-It most works on DMD.
+It mostly works on DMD.
 
 | Platform | Architecture | Type | Works? |
 |---|---|---|---|
