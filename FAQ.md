@@ -15,3 +15,6 @@ It is noticeable in dfile of the simplicity of the output which could lead peopl
 More information! It was quite something to outperform file, but it was worth it.
 
 And finally, I wanted to explore the vast canyon that is file formats and how to deal with them in general.
+
+# I compiled dfile and it won't give me the symlink target!
+See the [Windows and Symlinks](https://github.com/dd86k/dfile/wiki/Windows-and-Symlinks) Wiki article.
