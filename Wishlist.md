@@ -1,9 +1,11 @@
 # To cover
-What I wish to cover in the future.
+What I plan to cover in the future for more information.
 
-- Better ZIP coverage to get, for example, if it's an epub or Word document.
+- Better ZIP coverage (EPUB, OOXML, etc.)
 - JPEG
 - TIFF
+- BPG
+- FLIF
 
 # Documentation
 What I lack in documentation.
