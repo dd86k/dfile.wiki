@@ -11,25 +11,29 @@ dfile (~master) can provide extra information for the following files.
 # Images
 - PNG
 - GIF
+- Native Photoshop document (PSD)
 
 # Audio files
+- PCM (WAV)
 - Ogg
 - FLAC
 - MIDI
 - NES Sound Format (NESM)
-- SNES Sound Format (SPC2)
+- SNES Sound Format (SPC2)†
 
 # Documents
 - PalmDoc
 - Mobibook
+- Compound Binary Format document
 
 # Archive and compressed files
 - PKWare ZIP
-- KWAJ/SZDD (MS-DOS COMPACT/EXPAND)
-- ISO-9660 (CD images)
-- Tar
-- Microsoft Cabinet
-- InstallShield CAB
+- MS-DOS Compressed KWAJ/SZDD acrhives (COMPACT/EXPAND commands)
+- ISO-9660 (CD/DVD images)
+- Tar (includes GNU)
+- Microsoft Cabinet archives
+- InstallShield Cabinet archives
+- MS-PST
 
 # Packages
 - Debian
@@ -37,8 +41,8 @@ dfile (~master) can provide extra information for the following files.
 
 # Game files
 - PWAD/IWAD
-- GTA Text files
-- GTA RPF archives
+- GTA2+ (GBL/TXG) Text files†
+- GTA RPF archives†
 
 # Virtual disks
 - Oracle VirtualBox VDI
@@ -48,6 +52,12 @@ dfile (~master) can provide extra information for the following files.
 - QEMU QCOW2 and QED
 
 # Firmwares
-- TRX v1/v2
+- TRX v1/v2†
+
+# Models
+- PMX 
+
+# Others
+- MS-SHLLINK (.LNK)
 
 †Untested.
