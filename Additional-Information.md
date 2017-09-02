@@ -28,7 +28,7 @@ dfile (~master) can provide extra information for the following files.
 
 # Archive and compressed files
 - PKWare ZIP
-- MS-DOS Compressed KWAJ/SZDD acrhives (COMPACT/EXPAND commands)
+- MS-DOS Compressed KWAJ/SZDD archives(COMPACT/EXPAND commands)
 - ISO-9660 (CD/DVD images)
 - Tar (includes GNU)
 - Microsoft Cabinet archives
