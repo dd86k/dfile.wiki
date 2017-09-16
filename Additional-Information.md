@@ -4,17 +4,18 @@ dfile (~master) can provide extra information for the following files.
 - MZ (MS-DOS)
 - NE (Windows 1.x-3.x)
 - LE/LX (OS/2)
-- PE32/PE32+ (WindowsNT)
+- PE32/PE32+ (Windows)
 - ELF/FatELF (UNIX family)
 - Mach-O/Fat Mach-O (macOS)
 
 # Images
 - PNG
 - GIF
-- Native Photoshop document (PSD)
+- Native Photoshop documents (PSD)
 
 # Audio files
-- PCM (WAV)
+- WAVE
+- MP2 (with WAVE metadata)
 - Ogg
 - FLAC
 - MIDI
@@ -33,7 +34,7 @@ dfile (~master) can provide extra information for the following files.
 - Tar (includes GNU)
 - Microsoft Cabinet archives
 - InstallShield Cabinet archives
-- MS-PST
+- MS-PST (includes PST, OST, etc.)
 
 # Packages
 - Debian
