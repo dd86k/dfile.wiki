@@ -12,6 +12,8 @@ dfile (~master) can provide extra information for the following files.
 - PNG
 - GIF
 - Native Photoshop documents (PSD)
+- BPG
+- FLIF16
 
 # Audio files
 - WAVE
