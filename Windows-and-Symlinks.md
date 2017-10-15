@@ -1,6 +1,6 @@
 While Posix compliant systems have a nice `realpath` function, getting the target of a soft symbolic link on Windows gets pretty coarse and is done via `DeviceIoControl`.
 
-Symlink target support for Windows can be added via the `Symlink` version at compile time in the SDL configuration file.
+You can try out Windows Symlink support via the `Symlink` build-type.
 
 # Current support
 | Platform | Architecture | Type | Works? |
